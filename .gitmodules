@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "lasars"]
+	path = lasars
+	url = https://github.com/jessgrim/lasars_r_package
